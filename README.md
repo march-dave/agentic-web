@@ -1,4 +1,4 @@
-# The Open Agentic Web Challenge
+# The Open Agentic Web Challenge..
 
 
 Create, own and connect agents on today's web. [The Open Agentic Web](https://worldwideagenticweb.org).
